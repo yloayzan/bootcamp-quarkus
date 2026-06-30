@@ -1,4 +1,4 @@
-FROM docker.io/eclipse/temurin:21-jdk
+FROM docker.io/library/eclipse-temurin:21-jdk
 
 WORKDIR /app
 
